@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Treino de Mira 🎯</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      background: rgba(0,0,0,0.3);
+    }
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      margin: 15px 0;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+    button {
+      background: #00c6ff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #0072ff;
+      color: white;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  🎯 Painel de Treino de Mira
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🔥 Treino Diário</h2>
+    <button onclick="toggleTreino()">Mostrar / Ocultar</button>
+    <div id="treino" class="hidden">
+      <p><strong>5 min:</strong> Aquecimento</p>
+      <p><strong>10 min:</strong> Reflexo</p>
+      <p><strong>5 min:</strong> Controle de recoil</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function toggleTreino() {
+    document.getElementById("treino").classList.toggle("hidden");
+  }
+</script>
+
+</body>
+</html>
